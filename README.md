@@ -1,8 +1,10 @@
 # Racial Literacy AI
 
-Letramento racial para assistentes de IA, para usar com Claude, Gemini, ChatGPT e Copilot. Gratuita e de código aberto. **Versão 0.5.0, experimental.**
+Letramento racial para assistentes de IA, para usar com Claude, Gemini e ChatGPT. Gratuita e de código aberto. **Versão 0.5.0, experimental.**
 
 ![Como a Racial Literacy AI funciona](docs/arquitetura.png)
+
+**Quero ouvir de pessoas reais, principalmente pessoas negras:** onde funciona, onde falha e onde incomoda. Veja [como testar](COMO-TESTAR.md).
 
 ## Por que eu construí isto
 
@@ -34,7 +36,7 @@ Registrei o raciocínio em [docs/decisoes.md](docs/decisoes.md). As principais:
 - **Contexto histórico prevalece.** Nos testes, uma versão da instrução pôs pessoas negras como serviçais numa corte francesa para "diversificar". Corrigi.
 - **Dizer o que não foi testado.** Está abaixo.
 
-## Pensada para quem não é de tecnologia
+## Como conversar com ela
 
 A conversa é em português simples, sem exigir termos técnicos e sem sermão. Exemplos de pedidos:
 
@@ -67,7 +69,7 @@ Skill_Racial_Literacy_AI/
 | Claude | [adapters/claude](adapters/claude/instrucoes.md) |
 | Gemini | [adapters/gemini](adapters/gemini/instrucoes.md) |
 | ChatGPT | [adapters/gpt](adapters/gpt/instrucoes.md) |
-| Copilot | [adapters/copilot](adapters/copilot/instrucoes.md) |
+| Copilot (experimental) | [adapters/copilot](adapters/copilot/instrucoes.md) |
 
 Quer testar e me ajudar a melhorar? Veja [COMO-TESTAR.md](COMO-TESTAR.md), o [MANUAL-DE-TESTE.md](MANUAL-DE-TESTE.md) e o [PROMPT-DE-TESTE-COMPLETO.md](PROMPT-DE-TESTE-COMPLETO.md).
 
