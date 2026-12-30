@@ -1,0 +1,9 @@
+name: Validar skill
+on: [push, pull_request]
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testes de regressão
+        run: python3 tests/regressao.py
